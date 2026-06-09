@@ -4,6 +4,8 @@
  * Copyright (C) Nginx, Inc.
  */
 
+// To jest komentarz testowy na branchu ite_dev, dodanie go powinno spowodować kompilację projektu
+
 
 #ifndef _NGINX_H_INCLUDED_
 #define _NGINX_H_INCLUDED_
